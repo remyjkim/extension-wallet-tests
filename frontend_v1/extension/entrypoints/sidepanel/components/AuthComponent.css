@@ -1,0 +1,46 @@
+.auth-container {
+  padding: 16px;
+}
+
+.auth-success {
+  background: #e8f5e9;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #4caf50;
+  text-align: center;
+}
+
+.auth-success p {
+  margin: 0 0 16px 0;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.signout-button {
+  padding: 10px 20px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.signout-button:hover {
+  background: #d32f2f;
+}
+
+.auth-prompt {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+}
+
+.auth-prompt p {
+  margin: 0 0 16px 0;
+  color: #666;
+}
